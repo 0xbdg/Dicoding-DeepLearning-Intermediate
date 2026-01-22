@@ -1,0 +1,39 @@
+Ulasan: bakit tagal mag loading ml ko napilitan tuloy ako idelete ml ko tas nag download ulit ng ml akala ko net lang ml ata may problem
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 62ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: this game is good
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 52ms/step
+Prediksi Sentimen: Positif
+
+Ulasan: instead of being enjoyable playing this game only gives me stress even though its a vs game my teammates are always useless after winning about three matches in a row the matchmaking system then makes me lose around fifteen matches straight if these kinds of issues arent fixed in the future this game will never improve
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 60ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: the matchmaking pool sucks when you win  the matchmaking pool automatically gives you either ai dark system team or they pair you up with low skill level that you have to carry the whole game by yourself for example when you reach legend  stars the next game moonton will match and pair you with low skill level players for you to lose the matchmaking pool needs to be updated because it certainly is pathetic when they pair you up with noob players
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 55ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: always defeat
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 54ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: what happened i cant log in right now
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 74ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: the best game in the whole world i love this game
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 57ms/step
+Prediksi Sentimen: Positif
+
+Ulasan: i cant open the app call mobile legends i didnt even do nothing wrong 
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 51ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: i cant receive verification code in my gmail plss fix this
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 54ms/step
+Prediksi Sentimen: Negatif
+
+Ulasan: this game is great
+1/1 ━━━━━━━━━━━━━━━━━━━━ 0s 55ms/step
+Prediksi Sentimen: Positif
