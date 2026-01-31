@@ -1,0 +1,4 @@
+numpy
+metplotlib
+tensorflow
+tensorflowjs
