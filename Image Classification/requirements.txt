@@ -1,4 +1,5 @@
 numpy
 metplotlib
+scikit-learn
 tensorflow
 tensorflowjs
